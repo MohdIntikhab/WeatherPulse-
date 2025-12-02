@@ -1,0 +1,15 @@
+
+.SearchBox {
+  width: 100%;
+  display: flex;
+  flex-direction: column;     /* Stack input and button vertically */
+  justify-content: center;
+  align-items: center;        /* Center horizontally */
+  margin-top: 20px;
+  text-align: center;
+}
+
+.SearchBox button {
+  margin-top: 8px;           /* Space between input and button */
+  margin-bottom: 20px;        /* Space below button (fixes touching the card) */
+}

@@ -1,0 +1,15 @@
+.weatherApp {
+  display: flex;
+  flex-direction: column;   /* vertical layout */
+  align-items: center;      
+  justify-content: flex-start;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.weatherApp > * {
+  width: 100%;             /* each child takes full width */
+  display: flex;
+  justify-content: center; /* centers the content inside */
+}
+
